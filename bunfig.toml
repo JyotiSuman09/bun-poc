@@ -1,0 +1,13 @@
+[package]
+name = "bun-poc"
+version = "0.1.0"
+
+[test]
+preload = []
+
+[build]
+target = "bun"
+
+[run]
+# Configure runtime settings here
+shell = "system"
